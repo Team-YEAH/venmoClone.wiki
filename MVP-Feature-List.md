@@ -9,13 +9,13 @@ MVP FEATURE LIST
 * A logged-in user can request to be friends with other users through info such as phone #, email, or username. [ ]
 * A logged-in user can remove a friend. [ ]
 # Profiles [ ]
-## Transaction History 
-* A logged-in user can view their own transactions (sent payments, received payments, completed requests, uncompleted requests) under their personal details [ ]
-## Personal details
-* A logged-in user can view their personal balance on their profile page [ ]
-* A logged-in user can view their amount of friends on their profile page [ ]
-* A logged-in user can upload/edit profile image. [ ]
-* A logged-in user can change their profile details such as (profile username, full name, password, email, phone number) [ ] 
+* Transaction History 
+  * A logged-in user can view their own transactions (sent payments, received payments, completed requests, uncompleted requests) under their personal details [ ]
+* Personal details
+  * A logged-in user can view their personal balance on their profile page [ ]
+  * A logged-in user can view their amount of friends on their profile page [ ]
+  * A logged-in user can upload/edit profile image. [ ]
+  * A logged-in user can change their profile details such as (profile username, full name, password, email, phone number) [ ] 
 # Comments [ ]
 * Logged in Users can comment on certain transactions [ ]
 * We could maybe include a like/heart feature? Optional Feature
