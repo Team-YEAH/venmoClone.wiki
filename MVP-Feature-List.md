@@ -1,3 +1,4 @@
+### A Venmo clone that allows users to send and requests payments to their friends
 # Transactions between Friends [ ]
 * A logged-in user can send transactions(request/send) to other users who are friends [ ] 
 * Balance is updated after succession of money transactions (+$ or -$) [ ]
