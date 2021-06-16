@@ -19,6 +19,8 @@
 * Logged in Users can comment on certain transactions [ ]
 * We could maybe include a like/heart feature? Optional Feature
 * Logged in Users can delete comments. [ ]
+# Notes:
+* For security purposes, logged-out users only have the functionality to sign up for our application
 
 
 ## Bonus:
