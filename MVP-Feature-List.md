@@ -1,6 +1,6 @@
 MVP FEATURE LIST
 
-# Transactions between Friends (Requests) [ ]
+# Transactions between Friends [ ]
 * A logged-in user can send transactions(request/send) to other users who are friends [ ] 
 * Balance is updated after succession of money transactions (+$ or -$) [ ]
 * A logged-in user can accept or refuse transaction [ ] 
