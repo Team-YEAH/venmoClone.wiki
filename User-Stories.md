@@ -8,13 +8,13 @@
          1. I want to be able to try again without needing to refill the form with data that is already valid
 
 ## Log-In
-As a registered user, I want to be able to log in to the website via a login form
-1. When I’m on /login page:
-   1. I want to input my email, username, and password on a form
-   1. I want the website to log me in upon successfully completing the login process
-1. When I enter invalid information on the login form:
-   1. I want the website to inform me of certain validations that I did not pass
-   1. I want to be able to try again without needing to refill the form with data that is already valid
+   1. As a registered user, I want to be able to log in to the website via a login form
+      1. When I’m on /login page:
+         1. I want to input my email, username, and password on a form
+         1. I want the website to log me in upon successfully completing the login process
+      1. When I enter invalid information on the login form:
+         1. I want the website to inform me of certain validations that I did not pass
+         1. I want to be able to try again without needing to refill the form with data that is already valid
 
 ## Demo User
    1. As an unregistered/unauthorized user, I would like a seamless way to visit/test the site as a guest without having to login or sign-up. 
