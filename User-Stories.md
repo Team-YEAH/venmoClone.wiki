@@ -1,4 +1,3 @@
-# User Stories
 ## Registering for Website/App
    1. As an unregistered/unauthorized user, I want to be able to sign up for the website via sign-form form.
       1. When I’m on /signup page:
