@@ -15,6 +15,8 @@
   * A logged-in user can view their amount of friends on their profile page [ ]
   * A logged-in user can upload/edit profile image. [ ]
   * A logged-in user can change their profile details such as (profile username, full name, password, email, phone number) [ ] 
+  * A logged-in user can input their Payment Info(Credit Card, bank account info, etc) within their personal details
+User can create/view/update/delete their Payment Info
 # Comments [ ]
 * Logged in Users can comment on certain transactions [ ]
 * We could maybe include a like/heart feature? Optional Feature
